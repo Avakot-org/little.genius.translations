@@ -657,7 +657,7 @@
   "lib.Navbar.marketview": "Market view",
   "lib.Navbar.accountandsettings": "Account, settings & language",
   "lib.Navbar.guide": "Guide & Manual",
-  "welcome.title": "Welcome to Little Genius",
+  "welcome.title": "Little Genius へようこそ",
   "welcome.subtitle": "A few things worth knowing before you dive in.",
   "welcome.feature.liveSync.title": "Live Sync",
   "welcome.feature.liveSync.body": "While the game is running, your inventory, resources, and craft timers update automatically.",
