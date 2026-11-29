@@ -1460,7 +1460,7 @@
   "help.section.sidebarResources.showMissingOnly.title": "Montrer uniquement les ressources en quantité insuffisante",
   "help.section.sidebarResources.showMissingOnly.body": "Toggle the Missing switch next to the search bar to hide resources you already have enough of. Great for making a focused farming list.",
   "help.section.sidebarResources.columns.title": "Lignes et colonnes",
-  "help.section.sidebarResources.columns.body": "Chaque ressource occupe une ligne. En élargissant le panneau latéral (fonctionnalité exclusive aux abonnés Patreon), vous pouvez transformer la liste en tableau triable.",
+  "help.section.sidebarResources.columns.body": "Chaque ressource occupe une ligne. En élargissant le panneau latéral (fonctionnalité exclusive aux abonnés Patreon), vous pouvez étendre la liste en plusieurs colonnes.",
   "help.section.sidebarResources.details.title": "Détails",
   "help.section.sidebarResources.details.body": "Cliquez sur une ressource pour voir ses sources d'obtention et les objets qu'elle sert à fabriquer.",
   "help.section.sidebarResources.pins.title": "Épinglage",
