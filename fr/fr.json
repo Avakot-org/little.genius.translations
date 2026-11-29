@@ -899,7 +899,7 @@
   "lib.Dashboards.opt_missingOnly": "Manquant seulement",
   "lib.Dashboards.opt_count": "Afficher les x prochains changements météorologiques",
   "lib.Dashboards.opt_showDial": "Montrer l'horloge astrale",
-  "lib.Dashboards.opt_showEffects": "Show weather effects",
+  "lib.Dashboards.opt_showEffects": "Montrer les effets météorologiques",
   "lib.Dashboards.opt_timers": "Timers",
   "lib.Dashboards.opt_showCompleted": "Show completed",
   "lib.Dashboards.opt_cooldownOnly": "Only show bosses on cooldown",
