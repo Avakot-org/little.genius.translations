@@ -897,7 +897,7 @@
   "lib.Dashboards.opt_virtues": "Vertus",
   "lib.Dashboards.opt_ownedOnly": "Possédé seulement",
   "lib.Dashboards.opt_missingOnly": "Manquant seulement",
-  "lib.Dashboards.opt_count": "Forecast length",
+  "lib.Dashboards.opt_count": "Afficher les x prochains changements météorologiques",
   "lib.Dashboards.opt_showDial": "Show the day/night dial",
   "lib.Dashboards.opt_showEffects": "Show weather effects",
   "lib.Dashboards.opt_timers": "Timers",
