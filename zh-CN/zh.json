@@ -1631,10 +1631,10 @@
   "lib.Optimize.weaponsTab": "武器",
   "lib.Optimize.weaponType": "武器类型",
   "lib.Optimize.allTypes": "全部",
-  "lib.Optimize.weaponHint": "仅供参考：根据一次轻攻击的表现，对你的武器按这些奇能进行排名，并计入武器等级、锻造工艺和接合材料。选择一种武器类型，即可进行同类比较。",
+  "lib.Optimize.weaponHint": "仅供参考：根据一次轻击的表现，对你的武器按这些奇能进行排名，并计入武器等级、锻造工艺和接合材料。选择一种武器类型，即可进行同类比较。",
   "lib.Optimize.atMaxRank": "按 30 级进行比较",
   "lib.Optimize.rank": "等级",
-  "lib.Optimize.lightAttack": "轻攻击",
+  "lib.Optimize.lightAttack": "轻击",
   "lib.Optimize.fromVirtues": "根据奇能",
   "lib.Optimize.weaponSetTotal": "此护身符的最佳主武器与副武器搭配"
 }
