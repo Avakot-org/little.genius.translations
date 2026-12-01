@@ -951,6 +951,7 @@
   "lib.Dashboards.phase_noon": "Noon",
   "lib.Dashboards.phase_night": "Night",
   "lib.Dashboards.opt_onlyToday": "Only today",
+  "lib.Dashboards.opt_hideYesterday": "Hide yesterday",
   "lib.Dashboards.opt_pinnedOnly": "Only pinned events",
   "lib.Dashboards.opt_hideSystemTimers": "Hide reset and stock timers",
   "lib.Dashboards.opt_vendor": "Store",
