@@ -902,7 +902,7 @@
   "lib.Dashboards.opt_showEffects": "Montrer les effets météorologiques",
   "lib.Dashboards.opt_timers": "Minuteurs",
   "lib.Dashboards.opt_showCompleted": "Show completed",
-  "lib.Dashboards.opt_cooldownOnly": "Only show bosses on cooldown",
+  "lib.Dashboards.opt_cooldownOnly": "Montrer uniquement les boss en attente de réapparition",
   "lib.Dashboards.opt_compact": "Compact (no XP line)",
   "lib.Dashboards.opt_categories": "Catégories",
   "lib.Dashboards.opt_kinds": "Entry kinds",
