@@ -1613,5 +1613,11 @@
   "lib.PlayerSync.cadencefree": "Veja os dados da sua conta no Lite Genius. A sincronização acontece ao fim de cada sessão de jogo.",
   "lib.PlayerSync.delete": "Excluir dados sincronizados",
   "lib.PlayerSync.deleted": "Dados sincronizados excluídos.",
-  "lib.PlayerSync.failed": "Não foi possível sincronizar. Tente novamente mais tarde."
+  "lib.PlayerSync.failed": "Não foi possível sincronizar. Tente novamente mais tarde.",
+  "lib.Optimize.open": "Otimizar",
+  "lib.Optimize.total": "Total",
+  "lib.Optimize.physical": "Defesa Física",
+  "lib.Optimize.magick": "Defesa Mágica",
+  "lib.Optimize.stability": "Estabilidade",
+  "lib.Optimize.sortBy": "Ordenar por"
 }
