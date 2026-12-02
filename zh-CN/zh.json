@@ -1636,5 +1636,6 @@
   "lib.Optimize.rank": "等级",
   "lib.Optimize.lightAttack": "轻击",
   "lib.Optimize.fromVirtues": "根据奇能",
-  "lib.Optimize.weaponSetTotal": "此护身符的最佳主武器与副武器搭配"
+  "lib.Optimize.weaponSetTotal": "此护身符的最佳主武器与副武器搭配",
+  "lib.Dashboards.opt_hideYesterday": "隐藏昨日"
 }
