@@ -763,7 +763,7 @@
   "lib.Dashboards.duplicate": "Dupliquer",
   "lib.Dashboards.remove": "Supprimer la section",
   "lib.Dashboards.addWidget": "Ajouter un widget",
-  "lib.Dashboards.widgetUnavailable": "This widget isn't available right now.",
+  "lib.Dashboards.widgetUnavailable": "Ce widget est actuellement indisponible.",
   "lib.Dashboards.widget_mastery": "Mastery left",
   "lib.Dashboards.widget_journal-feed": "Latest journal entry",
   "lib.Dashboards.widget_events": "Évènements",
