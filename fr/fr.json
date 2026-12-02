@@ -886,7 +886,7 @@
   "lib.Dashboards.category_collection": "Collection",
   "lib.Dashboards.category_journal": "Journal",
   "lib.Dashboards.searchWidgets": "Rechercher un widget...",
-  "lib.Dashboards.noWidgets": "No widget matches that.",
+  "lib.Dashboards.noWidgets": "Aucun résultat",
   "lib.Dashboards.widgetOptions": "{{name}} options",
   "lib.Dashboards.panelOptions": "Options",
   "lib.Dashboards.hideTitleBar": "Cacher l'en-tête",
