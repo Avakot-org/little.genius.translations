@@ -1204,7 +1204,7 @@
   "lib.WeaponBuildModal.attunecaps": "Limites d'harmonisation",
   "lib.WeaponBuildModal.baselvl0": "Base (Nv 0)",
   "lib.WeaponBuildModal.buildcode": "Code du build :",
-  "lib.WeaponBuildModal.buildnotes": "Build Notes",
+  "lib.WeaponBuildModal.buildnotes": "Description du build",
   "lib.WeaponBuildModal.buildstats": "Statistiques du build",
   "lib.WeaponBuildModal.clearjoinery": "Enlever le Filigrane",
   "lib.WeaponBuildModal.clearrune": "Enlever la Rune",
