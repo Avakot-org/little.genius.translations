@@ -704,7 +704,7 @@
   "lib.MasteryHelper.pinned": "Épinglé",
   "lib.MasteryHelper.equipped": "Currently Equipped",
   "lib.MasteryHelper.pin": "Épingler",
-  "lib.SessionAnalysis.filterItems": "Filter items…",
+  "lib.SessionAnalysis.filterItems": "Rechercher un objet...",
   "lib.SessionAnalysis.total": "Total",
   "lib.SessionAnalysis.range_current": "Session actuelle",
   "lib.SessionAnalysis.range_last": "Session précédente",
