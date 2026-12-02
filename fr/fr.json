@@ -636,7 +636,7 @@
   "lib.StatsView.colKills": "Victimes",
   "lib.StatsView.colXP": "EXP",
   "lib.StatsView.colTimeUsed": "Temps d'utilisation",
-  "lib.StatsView.colTimeUsedTip": "How long this was equipped (hours or minutes), not raw seconds.",
+  "lib.StatsView.colTimeUsedTip": "La durée pendant laquelle ceci a fait partie de votre équipement, en heures ou en minutes.",
   "lib.StatsView.favoriteWeapon": "Arme favorite",
   "lib.StatsView.favoritePact": "Pacte favori",
   "lib.StatsView.hatedAdversary": "Ennemi le plus détesté",
@@ -1613,5 +1613,11 @@
   "lib.PlayerSync.cadencefree": "Show your account on liteGenius. Updates at the end of each play session.",
   "lib.PlayerSync.delete": "Supprimer les données synchronisées",
   "lib.PlayerSync.deleted": "Données synchronisées supprimées.",
-  "lib.PlayerSync.failed": "Échec de la synchronisation. Veuillez réessayer ultérieurement."
+  "lib.PlayerSync.failed": "Échec de la synchronisation. Veuillez réessayer ultérieurement.",
+  "lib.Optimize.weaponsTab": "Armes",
+  "lib.Optimize.weaponType": "Type d'arme",
+  "lib.Optimize.allTypes": "Tout",
+  "lib.Optimize.atMaxRank": "Comparer au rang 30",
+  "lib.Optimize.rank": "Rang",
+  "lib.Optimize.lightAttack": "Attaque normale"
 }
