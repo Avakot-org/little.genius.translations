@@ -1115,6 +1115,8 @@
   "lib.RightSidebar.weblinuxbanner": "Hey, you don't need to fill all of this by hand! Little Genius does it for you! Now on linux-ish",
   "lib.SettingsModal.disablefounderi": "Disable Founder Items",
   "lib.SettingsModal.disableunobtain": "Disable Unobtainable Items",
+  "lib.SettingsModal.showodeinfamy": "Show Ode Infamy",
+  "lib.SettingsModal.showodeinfamydesc": "Display Ode Syndicate infamy alongside regular faction standings",
   "lib.SettingsModal.runinbackground": "Run in background when closed",
   "lib.SettingsModal.disablefoundersdesc": "Hide Items that are tagged with \"Founders\"",
   "lib.SettingsModal.disableunobtaineddesc": "Hide items that are tagged with \"Unobtainable\"",
