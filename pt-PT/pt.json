@@ -1636,5 +1636,12 @@
   "lib.PlayerSync.cadencefree": "Veja os dados da sua conta no Lite Genius. A sincronização acontece ao fim de cada sessão de jogo.",
   "lib.PlayerSync.delete": "Excluir dados sincronizados",
   "lib.PlayerSync.deleted": "Dados sincronizados excluídos.",
-  "lib.PlayerSync.failed": "Não foi possível sincronizar. Tente novamente mais tarde."
+  "lib.PlayerSync.failed": "Não foi possível sincronizar. Tente novamente mais tarde.",
+  "lib.JournalSettings.deleteMatchingConfirmMessage": "Excluir os registros do tipo {{type}} com mais de {{age}}? Esta ação não pode ser desfeita.",
+  "lib.JournalSettings.allTypes": "Todos os tipos",
+  "lib.JournalSettings.ageAny": "Qualquer período",
+  "lib.JournalSettings.deleteTypeConfirmMessage": "Excluir todos os registros do tipo {{type}}? Esta ação não pode ser desfeita.",
+  "lib.JournalSettings.deleteTypeAria": "Tipo de registro a excluir",
+  "lib.SettingsModal.showodeinfamy": "Mostrar Infâmia dos Odes",
+  "lib.SettingsModal.showodeinfamydesc": "Mostra a Infâmia dos Odes junto com o Prestígio das demais facções"
 }
