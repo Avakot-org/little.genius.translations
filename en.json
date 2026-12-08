@@ -1643,5 +1643,11 @@
   "lib.PlayerSync.cadencefree": "Show your account on liteGenius. Updates at the end of each play session.",
   "lib.PlayerSync.delete": "Delete synced data",
   "lib.PlayerSync.deleted": "Synced data deleted.",
-  "lib.PlayerSync.failed": "Sync failed, try again later."
+  "lib.PlayerSync.failed": "Sync failed, try again later.",
+  "lib.PlayerSync.lastsynced": "Last synced at {{time}}.",
+  "lib.PlayerSync.lastfailed": "Last sync didn't go through ({{time}}). Trying again shortly.",
+  "lib.PlayerSync.syncnow": "Sync now",
+  "lib.CalendarView.ancestorsprompt": "Which ancestors have you met? Each day's visitor depends on it.",
+  "lib.CalendarView.ancestorsdone": "Done",
+  "lib.CalendarView.ancestorsedit": "Ancestors met"
 }
