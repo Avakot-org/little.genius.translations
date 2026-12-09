@@ -1641,5 +1641,13 @@
   "lib.JournalSettings.allTypes": "所有类型",
   "lib.JournalSettings.ageAny": "任意时间",
   "lib.JournalSettings.deleteTypeConfirmMessage": "删除所有 {{type}} 条目？此操作无法撤销。",
-  "lib.JournalSettings.deleteTypeAria": "要删除的条目类型"
+  "lib.JournalSettings.deleteTypeAria": "要删除的条目类型",
+  "lib.SettingsModal.showodeinfamy": "显示讴德恶名",
+  "lib.SettingsModal.showodeinfamydesc": "显示讴德恶名并将其与常规势力声望一同展示",
+  "lib.PlayerSync.lastsynced": "上次同步时间：{{time}}。",
+  "lib.PlayerSync.lastfailed": "上次同步失败（{{time}}）。即将重试。",
+  "lib.PlayerSync.syncnow": "立即同步",
+  "lib.CalendarView.ancestorsprompt": "你见过哪些先祖？每天到访的先祖取决于此。",
+  "lib.CalendarView.ancestorsdone": "完成",
+  "lib.CalendarView.ancestorsedit": "已邂逅的先祖"
 }
