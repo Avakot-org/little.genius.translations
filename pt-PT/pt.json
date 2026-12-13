@@ -1643,5 +1643,11 @@
   "lib.JournalSettings.deleteTypeConfirmMessage": "Excluir todos os registros do tipo {{type}}? Esta ação não pode ser desfeita.",
   "lib.JournalSettings.deleteTypeAria": "Tipo de registro a excluir",
   "lib.SettingsModal.showodeinfamy": "Mostrar Infâmia dos Odes",
-  "lib.SettingsModal.showodeinfamydesc": "Mostra a Infâmia dos Odes junto com o Prestígio das demais facções"
+  "lib.SettingsModal.showodeinfamydesc": "Mostra a Infâmia dos Odes junto com o Prestígio das demais facções",
+  "lib.PlayerSync.lastsynced": "Última sincronização: {{time}}.",
+  "lib.PlayerSync.lastfailed": "A última sincronização falhou ({{time}}). O app tentará novamente em instantes.",
+  "lib.PlayerSync.syncnow": "Sincronizar agora",
+  "lib.CalendarView.ancestorsprompt": "Quais Ancestrais você já conheceu? O visitante de cada dia depende disso.",
+  "lib.CalendarView.ancestorsdone": "Concluído",
+  "lib.CalendarView.ancestorsedit": "Ancestrais conhecidos"
 }
