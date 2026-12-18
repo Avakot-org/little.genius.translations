@@ -721,7 +721,7 @@
   "lib.MasteryHelper.tabSessions": "Analiza Sesji",
   "lib.MasteryHelper.tabPlanner": "Planer",
   "lib.MasteryHelper.owned": "Posiadane",
-  "lib.MasteryHelper.notOwned": "Nie posiadane",
+  "lib.MasteryHelper.notOwned": "Nie zdobyto",
   "lib.MasteryHelper.ownedCount": "{{n}}/{{total}} posiadanych",
   "lib.MasteryHelper.pinned": "Przypięte",
   "lib.MasteryHelper.equipped": "Obecnie założone",
