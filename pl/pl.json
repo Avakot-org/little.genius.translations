@@ -334,7 +334,7 @@
   "lib.Optimize.weaponHint": "Suggestions only: your weapons ranked by one light attack for these virtues, with their rank, craftwork and joinery. Pick a type to compare like with like.",
   "lib.Optimize.atMaxRank": "Compare at rank 30",
   "lib.Optimize.rank": "Rank",
-  "lib.Optimize.lightAttack": "Light attack",
+  "lib.Optimize.lightAttack": "Lekki atak",
   "lib.Optimize.fromVirtues": "From virtues",
   "lib.Optimize.weaponSetTotal": "Best primary plus best secondary with this talisman",
   "lib.ArmoryView.pickItem": "Wybierz przedmiot",
