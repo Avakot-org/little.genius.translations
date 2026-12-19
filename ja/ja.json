@@ -688,7 +688,7 @@
   "welcome.subtitle": "A few things worth knowing before you dive in.",
   "welcome.feature.liveSync.title": "Live Sync",
   "welcome.feature.liveSync.body": "While the game is running, your inventory, resources, and craft timers update automatically.",
-  "welcome.feature.search.title": "Search Everywhere",
+  "welcome.feature.search.title": "どこでも検索",
   "welcome.feature.search.body": "Every major view has a search bar — type any part of an item name to filter the list instantly.",
   "welcome.feature.rightClick.title": "Right-Click for More",
   "welcome.feature.rightClick.body": "A dashed yellow outline means right-clicking opens a context menu with more actions. Try it:",
