@@ -925,6 +925,7 @@
   "lib.Dashboards.opt_ownedOnly": "仅显示已拥有",
   "lib.Dashboards.opt_missingOnly": "仅显示缺少项",
   "lib.Dashboards.opt_count": "预报时长",
+  "lib.Dashboards.opt_shown": "Entries shown",
   "lib.Dashboards.opt_showDial": "显示昼夜天象盘",
   "lib.Dashboards.opt_showEffects": "显示天气特效",
   "lib.Dashboards.opt_timers": "计时器",

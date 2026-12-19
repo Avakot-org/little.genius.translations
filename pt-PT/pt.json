@@ -925,6 +925,7 @@
   "lib.Dashboards.opt_ownedOnly": "Apenas obtidos",
   "lib.Dashboards.opt_missingOnly": "Apenas não obtidos",
   "lib.Dashboards.opt_count": "Duração da previsão",
+  "lib.Dashboards.opt_shown": "Entries shown",
   "lib.Dashboards.opt_showDial": "Exibir o mostrador de dia e noite",
   "lib.Dashboards.opt_showEffects": "Exibir efeitos climáticos",
   "lib.Dashboards.opt_timers": "Temporizadores",

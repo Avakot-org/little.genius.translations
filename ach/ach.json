@@ -925,6 +925,7 @@
   "lib.Dashboards.opt_ownedOnly": "crwdns5596:0crwdne5596:0",
   "lib.Dashboards.opt_missingOnly": "crwdns5598:0crwdne5598:0",
   "lib.Dashboards.opt_count": "crwdns5600:0crwdne5600:0",
+  "lib.Dashboards.opt_shown": "Entries shown",
   "lib.Dashboards.opt_showDial": "crwdns5602:0crwdne5602:0",
   "lib.Dashboards.opt_showEffects": "crwdns5604:0crwdne5604:0",
   "lib.Dashboards.opt_timers": "crwdns5606:0crwdne5606:0",

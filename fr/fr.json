@@ -925,6 +925,7 @@
   "lib.Dashboards.opt_ownedOnly": "Possédé seulement",
   "lib.Dashboards.opt_missingOnly": "Manquant seulement",
   "lib.Dashboards.opt_count": "Afficher les x prochains changements météorologiques",
+  "lib.Dashboards.opt_shown": "Entries shown",
   "lib.Dashboards.opt_showDial": "Montrer l'horloge astrale",
   "lib.Dashboards.opt_showEffects": "Montrer les effets météorologiques",
   "lib.Dashboards.opt_timers": "Minuteurs",

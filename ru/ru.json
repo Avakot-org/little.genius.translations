@@ -925,6 +925,7 @@
   "lib.Dashboards.opt_ownedOnly": "Только имеющиеся",
   "lib.Dashboards.opt_missingOnly": "Только недостающие",
   "lib.Dashboards.opt_count": "Длительность прогноза",
+  "lib.Dashboards.opt_shown": "Entries shown",
   "lib.Dashboards.opt_showDial": "Показывать циферблат дня и ночи",
   "lib.Dashboards.opt_showEffects": "Показывать погодные эффекты",
   "lib.Dashboards.opt_timers": "Таймеры",
