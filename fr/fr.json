@@ -255,7 +255,7 @@
   "lib.FoundryView.chordstoneplanner": "Chordstone planner",
   "lib.FoundryView.chordstoneowned": "Quantité possédée",
   "lib.FoundryView.chordstonewant": "how many you want",
-  "lib.FoundryView.chordstonecraft": "craft {{n}}",
+  "lib.FoundryView.chordstonecraft": "{{n}} à fabriquer",
   "lib.FoundryView.chordstonealldone": "You already have everything for these Chordstones.",
   "lib.FoundryView.activecraft": "Active Craft",
   "lib.FoundryView.activecrafts": "fabrication(s) en cours",
