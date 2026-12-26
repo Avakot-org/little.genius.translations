@@ -253,7 +253,7 @@
   "lib.EnhancementsPanel.harmsearch": "Rechercher…",
   "lib.EnhancementsPanel.harmtotal": "Total",
   "lib.FoundryView.chordstoneplanner": "Chordstone planner",
-  "lib.FoundryView.chordstoneowned": "Owned",
+  "lib.FoundryView.chordstoneowned": "Quantité possédée",
   "lib.FoundryView.chordstonewant": "how many you want",
   "lib.FoundryView.chordstonecraft": "craft {{n}}",
   "lib.FoundryView.chordstonealldone": "You already have everything for these Chordstones.",
