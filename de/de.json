@@ -360,7 +360,7 @@
   "lib.InventoryView.allweapons": "Alle Waffen",
   "lib.InventoryView.categoryarmor": "Rüstungen",
   "lib.InventoryView.categorypacts": "Pakte",
-  "lib.InventoryView.categoryweapons": "Waffe",
+  "lib.InventoryView.categoryweapons": "Waffen",
   "lib.InventoryView.categorydiscoveries": "Discoveries",
   "lib.InventoryView.discoverySubAll": "All",
   "lib.InventoryView.discoverySubLocation": "Locations",
